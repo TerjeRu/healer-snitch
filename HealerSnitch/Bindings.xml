@@ -1,0 +1,11 @@
+<Bindings>
+	<Binding name="HEALERSNITCH_YES" category="Healer Snitch">
+		HealerSnitch_Mark(true)
+	</Binding>
+	<Binding name="HEALERSNITCH_NO" category="Healer Snitch">
+		HealerSnitch_Mark(false)
+	</Binding>
+	<Binding name="HEALERSNITCH_AUTO" category="Healer Snitch">
+		HealerSnitch_Mark(nil)
+	</Binding>
+</Bindings>

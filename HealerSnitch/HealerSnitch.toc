@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Healer Snitch
+## Notes: Marks the enemy healers worth killing in battlegrounds and shows which of your healers keeps healing you. /healersnitch
+## Author: Terje
+## Version: 1.0.0
+## Category: PvP
+## IconTexture: Interface\AddOns\HealerSnitch\icons\logo.tga
+## SavedVariables: HealerSnitchDB
+## X-License: MIT
+## X-Website: https://github.com/TerjeRu/healer-snitch
+## AddonCompartmentFunc: HealerSnitch_OnAddonCompartmentClick
+
+Locale.lua
+Icons.lua
+Core.lua
+Helpers.lua
+Options.lua
